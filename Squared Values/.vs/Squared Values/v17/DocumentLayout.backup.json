@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GitHub\\GPT-Week3\\Squared Values\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B9F037-BAF5-49E2-87C1-031C54457EB3}|Squared Values\\Squared Values.vcxproj|E:\\GitHub\\GPT-Week3\\Squared Values\\Squared Values\\Squared Values.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B9B9F037-BAF5-49E2-87C1-031C54457EB3}|Squared Values\\Squared Values.vcxproj|solutionrelative:Squared Values\\Squared Values.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Squared Values.cpp",
+              "DocumentMoniker": "E:\\GitHub\\GPT-Week3\\Squared Values\\Squared Values\\Squared Values.cpp",
+              "RelativeDocumentMoniker": "Squared Values\\Squared Values.cpp",
+              "ToolTip": "E:\\GitHub\\GPT-Week3\\Squared Values\\Squared Values\\Squared Values.cpp",
+              "RelativeToolTip": "Squared Values\\Squared Values.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-12T15:30:19.98Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
